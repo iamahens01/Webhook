@@ -6,7 +6,7 @@ public class LoginTest {
 	@Test
 	void login()
 	{
-		System.out.println("Loginn");
+		System.out.println("Loginnghgy");
 	}
 
 }
